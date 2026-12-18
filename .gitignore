@@ -1,0 +1,19 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Mininet logs
+*.log
+pcap/
+
+# PDF/preview artefacts
+page-*.jpg
+*.pdf
+plain.txt
+build_report.js

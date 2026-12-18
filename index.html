@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7COM2008 Cloud Demo - 25115638</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0; padding: 0;
+            background: #f5f7fa; color: #222;
+        }
+        header {
+            background: #002d62; color: #fff;
+            padding: 28px; text-align: center;
+        }
+        main {
+            max-width: 720px; margin: 40px auto;
+            background: #fff; padding: 32px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+        }
+        h1 { margin: 0; font-size: 1.9em; }
+        h2 { color: #002d62; }
+        code { background: #eef; padding: 2px 4px; border-radius: 3px; }
+        footer {
+            text-align: center; padding: 16px;
+            color: #555; font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cloud Networking Demonstration</h1>
+        <p>7COM2008 - Task 3 - static site deployed from GitHub to render.com</p>
+    </header>
+    <main>
+        <h2>Welcome</h2>
+        <p>This static site is hosted on <strong>render.com</strong> from a GitHub
+        repository and is accessed from host <code>h1</code> inside a three-switch
+        Mininet topology through a NAT gateway.</p>
+
+        <h2>Emulation</h2>
+        <ul>
+            <li>3 OpenFlow switches: <code>s1</code>, <code>s2</code>, <code>s3</code></li>
+            <li>2 hosts on <code>10.0.0.0/24</code>: <code>h1</code>, <code>h2</code></li>
+            <li>NAT node at <code>10.0.0.254</code></li>
+        </ul>
+
+        <h2>How to view this page</h2>
+        <p>From inside H1's xterm:</p>
+        <pre><code>curl -I https://sevencom2008-site.onrender.com
+lynx   https://sevencom2008-site.onrender.com</code></pre>
+
+        <h2>Student</h2>
+        <p>Produced for the 7COM2008 coursework by student <strong>25115638</strong>.</p>
+    </main>
+    <footer>
+        Student ID: 25115638 - University of Hertfordshire - 2026/27
+    </footer>
+</body>
+</html>
